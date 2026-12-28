@@ -68,7 +68,7 @@
 }
 
 \title{Budowa i kalibracja spektrometru}
-\author{Autor}
+\author{Author}
 \date{Grudzień 2026}
 
 \begin{document}
@@ -76,11 +76,11 @@
 \maketitle
 
 \begin{abstract}
-%TODO
+Zbudowano spektrometr optyczny z transmisyjną siatką dyfrakcyjną, trzema soczewkami i skanerem PASCO OS-8441. Zarejestrowano widma lampy spektralnej dla siatek 1000 i \SI{500}{rys\per\milli\meter} oraz dla czterech szczelin wejściowych. Spektrometr skalibrowano na podstawie linii lampy, których długości fal wyznaczono spektrometrem Flame-T, przyjmując liniową zależność położenia od długości fali. Niepewność wyznaczanej długości fali wynosi od \num{2.5} do \SI{2.9}{\nano\meter} dla siatki \SI{500}{rys\per\milli\meter} i od \num{3.7} do \SI{4.4}{\nano\meter} dla siatki \SI{1000}{rys\per\milli\meter}. Dla gęstszej siatki model liniowy nie opisuje danych w granicach niepewności, więc jest jedynie przybliżeniem.
 \end{abstract}
 
 \section{Wstęp teoretyczny}
-Niech na siatkę dyfrakcyjną o stałej $D$ pada prostopadle płaska fala monochromatyczna o długości $\lambda$. Zgodnie z zasadą Huygensa każda oświetlona szczelina jest źródłem nowej fali cylindrycznej. Pole $E(x,t)$ w punkcie obserwacji jest więc sumą pól pochodzących od wszystkich tych źródeł.
+Niech na siatkę dyfrakcyjną o stałej $D$ pada prostopadle płaska fala monochromatyczna o długości $\lambda$. Zgodnie z zasadą Huygensa każda oświetlona szczelina staje się źródłem nowej fali cylindrycznej. Pole $E(x,t)$ w~punkcie obserwacji jest więc sumą pól pochodzących od wszystkich tych źródeł.
 
 \begin{figure}[!ht]
 \centering
@@ -175,7 +175,7 @@ Niech na siatkę dyfrakcyjną o stałej $D$ pada prostopadle płaska fala monoch
 \label{fig:grating_geometry}
 \vspace{-0.5em}
 \end{figure}
-Niech oświetlonych będzie $2N+1$ wąskich szczelin o numerach $n = -N, \dots, N$, gdzie $n = 0$ oznacza szczelinę środkową. Geometrię układu przedstawiono na Rysunku~\ref{fig:grating_geometry}. W przypadku obserwacji pod kątem $\theta$, daleko od siatki, promienie biegnące ze szczelin są praktycznie równoległe, a drogi promieni z sąsiednich szczelin różnią się o $\Delta = D\sin\theta$. Jeśli $x$ jest drogą od szczeliny środkowej do punktu obserwacji, to droga od $n$-tej szczeliny wynosi $x + n\Delta$. Faza pochodzącej z niej fali ma zatem postać $kx + n\delta - \omega t$, gdzie $k = 2\pi/\lambda$, a
+Niech oświetlonych będzie $2N+1$ wąskich szczelin o numerach $n = -N, \dots, N$, gdzie $n = 0$ oznacza szczelinę środkową. Geometrię układu przedstawiono na Rysunku~\ref{fig:grating_geometry}. Przy obserwacji pod kątem $\theta$, daleko od siatki, promienie biegnące ze szczelin są praktycznie równoległe, a drogi promieni z sąsiednich szczelin różnią się o~$\Delta = D\sin\theta$. Jeśli $x$ jest drogą od szczeliny środkowej do punktu obserwacji, to droga od $n$-tej szczeliny wynosi $x + n\Delta$. Faza pochodzącej z niej fali ma zatem postać $kx + n\delta - \omega t$, gdzie $k = 2\pi/\lambda$, a
 
 \begin{equation}
 \delta = \frac{2\pi}{\lambda}\,D\sin\theta
@@ -193,7 +193,7 @@ Korzystając z zależności $\sin\alpha = \operatorname{Im} e^{i\alpha}$, można
 \begin{equation}
 E(x,t) = E_0 \operatorname{Im}\left[ e^{i(kx - \omega t)} \sum_{n=-N}^{N} e^{in\delta} \right]
 \end{equation}
-Występująca tu suma jest szeregiem geometrycznym o ilorazie $e^{i\delta}$ i $2N+1$ wyrazach
+Występująca tu suma to szereg geometryczny o ilorazie $e^{i\delta}$ i $2N+1$ wyrazach
 
 \begin{equation}
 \sum_{n=-N}^{N} e^{in\delta}
@@ -242,7 +242,7 @@ gdzie $m$ jest rzędem widma. Między maksimami głównymi występują zera i zn
 \label{fig:plots_grating}
 \vspace{-0.5em}
 \end{figure}
-Dotychczas rozważano światło monochromatyczne, natomiast istotą działania spektrometru jest rozdzielenie światła polichromatycznego, złożonego z fal o różnych długościach. Zgodnie z równaniem~\eqref{eq:grating} dla tego samego rzędu i~$m \neq 0$ każda z nich ma maksimum pod innym kątem, przy czym fale dłuższe uginają się silniej. Ilustruje to Rysunek~\ref{fig:diffraction_scheme} dla światła białego: pośrodku widoczny jest nierozszczepiony prążek zerowego rzędu, a po obu jego stronach widma kolejnych rzędów.
+Dotychczas rozważano światło monochromatyczne. Działanie spektrometru polega natomiast na rozdzieleniu światła polichromatycznego, złożonego z fal o różnych długościach. Zgodnie z równaniem~\eqref{eq:grating} dla tego samego rzędu i~$m \neq 0$ każda z nich ma maksimum pod innym kątem, przy czym fale dłuższe uginają się silniej. Ilustruje to Rysunek~\ref{fig:diffraction_scheme} dla światła białego: pośrodku widoczny jest nierozszczepiony prążek zerowego rzędu, a~po obu jego stronach widma kolejnych rzędów.
 
 \begin{figure}[ht]
   \centering
@@ -250,16 +250,15 @@ Dotychczas rozważano światło monochromatyczne, natomiast istotą działania s
   \caption{Światło białe rozszczepione przez siatkę dyfrakcyjną, obserwowane na ekranie. Kolorami zaznaczono kąty ugięcia światła czerwonego i niebieskiego w pierwszym ($\theta_1$) i drugim ($\theta_2$) rzędzie widma. Rysunek z instrukcji do ćwiczenia \cite{ins}.}
   \label{fig:diffraction_scheme}
   \vspace{-1.2em}
-\end{figure}\FloatBarrier
+\end{figure}
 
 \FloatBarrier
 \section{Budowa układu pomiarowego}
-Układ budowano na płycie optycznej wzdłuż osi optycznej wyznaczonej przez wstępnie zamocowany czerwony laser półprzewodnikowy, który później wymieniono na lampę spektralną. Soczewki $S_1$ o ogniskowej \SI{5}{\centi\meter} i $S_2$ o ogniskowej \SI{10}{\centi\meter} (ogniskowe soczewek użytych w układzie są wartościami nominalnymi, a ich niepewności nie zostały podane) dostawiano pojedynczo i ustawiano tak, aby wiązka przepuszczona przez soczewkę trafiała w ten sam punkt na ekranie oddalonym o ok. \SI{0.6}{\meter}, co przed jej dostawieniem. Dodatkowo kontrolowano, czy wiązka odbita od soczewki wraca do otworu wyjściowego lasera, co zapewniało prostopadłość soczewki do osi optycznej.
+Układ, którego schemat przedstawiono na Rysunku~\ref{fig:spectrometer_scheme}, zbudowano na płycie optycznej. Oś optyczną wyznaczał czerwony laser półprzewodnikowy, zastąpiony później lampą spektralną. Soczewki $S_1$ i $S_2$ o ogniskowych \SI{5}{\centi\meter} i \SI{10}{\centi\meter} (wartości nominalne, bez podanych niepewności) dostawiano pojedynczo i ustawiano tak, aby wiązka przechodząca trafiała w ten sam punkt ekranu oddalonego o ok. \SI{0.6}{\meter} co przed jej dostawieniem. Dodatkowo kontrolowano, czy wiązka odbita od soczewki wraca do otworu wyjściowego lasera, co zapewniało prostopadłość soczewki do osi optycznej.
 
-Następnie położenie soczewek $S_1$ i $S_2$ skorygowano tak, aby wiązka była skolimowana. Za kryterium przyjęto skupienie wiązki na ścianie w odległości ok. \SI{8}{\meter}, nadal kontrolując wiązkę przepuszczoną i odbitą.
-W~wiązce skolimowanej ustawiono siatkę dyfrakcyjną tak, aby odbita od niej wiązka wracała do otworu wyjściowego lasera, co zapewniało prostopadłość siatki do osi optycznej.
+Następnie skorygowano położenie obu soczewek tak, aby za $S_2$ otrzymać wiązkę skolimowaną. Za kryterium przyjęto skupienie wiązki na ścianie w odległej o ok. \SI{8}{\meter}. W~wiązce skolimowanej ustawiono siatkę dyfrakcyjną prostopadle do osi optycznej, tak aby wiązka od niej odbita wracała do lasera.
 
-W kolejnym kroku soczewkę $S_3$ o ogniskowej \SI{10}{\centi\meter} ustawiono w przybliżeniu prostopadle do osi optycznej wiązki ugiętej w pierwszym rzędzie. Tym razem kontrolowano już tylko, czy wiązka po dostawieniu soczewki trafia w ten sam punkt na ekranie co przed jej dostawieniem. Prostopadłość soczewki nie była sprawdzana metodą wiązki odbitej. Soczewkę umieszczono możliwie blisko siatki, tak aby skupiała całe widmo widzialne, a promienie ugięte biegły jak najbliżej jej osi optycznej, lecz na tyle daleko, aby wiązka zerowego rzędu przechodziła poza soczewką i nie była przez nią załamywana.
+Soczewkę $S_3$ o ogniskowej \SI{10}{\centi\meter} ustawiono w przybliżeniu prostopadle do wiązki ugiętej w pierwszym rzędzie. Kontrolowano tylko położenie wiązki przechodzącej, bez sprawdzania wiązki odbitej. Soczewkę umieszczono możliwie blisko siatki, tak aby skupiała całe widmo widzialne, a promienie ugięte biegły blisko jej osi, lecz na tyle daleko, aby wiązka zerowego rzędu ją omijała.
 
 \begin{figure}[ht]
   \centering
@@ -268,19 +267,19 @@ W kolejnym kroku soczewkę $S_3$ o ogniskowej \SI{10}{\centi\meter} ustawiono w 
   \label{fig:spectrometer_scheme}
 \end{figure}
 
-W miejsce lasera ustawiono lampę spektralną. Dostawiono skaner PASCO, ustawiając go w przybliżeniu prostopadle do osi optycznej i w przybliżeniu w ognisku soczewki $S_3$.
-Następnie szczelinę wejściową wymieniono na najwęższą (\SI{0.2}{\milli\meter}), a czujnik światła skanera ustawiono tak, aby jego przesłona znajdowała się na prążku widmowym. W kilku iteracjach korygowano położenie szczeliny i lampy, aby uzyskać na skanerze maksimum intensywności przy przesłonie \SI{0.2}{\milli\meter}.
+W miejsce lasera ustawiono lampę spektralną, a w przybliżeniu w ognisku soczewki $S_3$ i prostopadle do osi optycznej -- skaner PASCO.
+Przy szczelinie wejściowej i przesłonie skanera o szerokości (\SI{0.2}{\milli\meter}) czujnik ustawiono na prążku widmowym, po czym w kilku iteracjach korygowano położenia szczeliny i lampy aż do uzyskania maksymalnego natężenia.
 
-Przy pomiarach czujnik światła skanera przesuwano powoli, aby uzyskać dużą rozdzielczość pomiaru oraz aby rejestrowany sygnał odpowiadał odczytanemu położeniu czujnika. Pomiary wykonywano zawsze w jednym kierunku, ponieważ z powodu luzów w korbie i szynie skanera przy zmianie kierunku ruchu obserwowano w programie Capstone histerezę natężenia światła. Czułość czujnika światła ustawiono na wysoką.
+Czujnik przesuwano powoli, aby uzyskać dużą gęstość punktów i zgodność sygnału z odczytywanym położeniem. Wszystkie skany wykonano w tym samym kierunku, ponieważ luzy w korbie i szynie skanera powodowały przy zmianie kierunku histerezę widoczną w programie Capstone. Czułość czujnika światła ustawiono na wysoką.
 
-Po wykonaniu pomiarów dla siatki \SI{1000}{rys\per\milli\meter} zamieniono ją na siatkę \SI{500}{rys\per\milli\meter} i powtórzono analogiczną procedurę. Ponieważ zmieniło się położenie wiązki ugiętej w pierwszym rzędzie, ponownie ustawiono soczewkę $S_3$ oraz skaner PASCO. Na koniec widmo lampy spektralnej zarejestrowano komercyjnym spektrometrem Flame-T firmy Ocean Insight. Światłowód podłączony do spektrometru skierowano na lampę i~ustawiono w odległości ok. \SI{10}{\centi\meter} od niej.
+Po wykonaniu pomiarów dla siatki \SI{1000}{rys\per\milli\meter} zamieniono ją na siatkę \SI{500}{rys\per\milli\meter} i powtórzono procedurę. Ponieważ zmieniło się położenie wiązki ugiętej w pierwszym rzędzie, ponownie ustawiono soczewkę $S_3$ oraz skaner PASCO. Na koniec widmo lampy spektralnej zarejestrowano komercyjnym spektrometrem Flame-T firmy Ocean Insight. Światłowód podłączony do spektrometru skierowano na lampę i~ustawiono w odległości ok. \SI{10}{\centi\meter} od niej.
 
-Jako szczeliny wejściowe użyto cienkich plastikowych płytek z pionową szparą. Zostały one wydrukowane w drukarce 3D, dlatego ich nominalne szerokości są wątpliwe. Obrys wydruku zazwyczaj wychodzi nieco szerszy od zaprojektowanego, przez co szpara jest węższa niż w modelu CAD. Nie wiadomo, czy osoba odpowiedzialna za wydruk uwzględniła odpowiednią poprawkę. Przy stanowisku nie było przyrządu do bezpośredniego sprawdzenia szerokości szczelin, a weryfikacja pośrednia nie należała do celów pomiarów. Rzeczywiste szerokości szczelin mogą więc być mniejsze od nominalnych. % TODO "nie należała do celów pomiarów" czy i jak wpływa to na wynik?
+Szczelinami wejściowymi były cienkie płytki z pionową szparą, wydrukowane w drukarce 3D. Obrys takiego wydruku zwykle wychodzi nieco szerszy od zaprojektowanego, więc rzeczywiste szerokości szczelin mogą być mniejsze od nominalnych, o ile nie uwzględniono tego w modelu CAD. Na stanowisku nie było przyrządu pozwalającego je zmierzyć. Kalibracja opiera się na położeniach pików, więc nominalne szerokości nie wchodzą do niej bezpośrednio, mają natomiast znaczenie dla interpretacji szerokości linii.
 
-Poza tym numeracja szczelin wejściowych przy stanowisku pomiarowym była niezgodna z instrukcją, dlatego szerokości przypisano do szczelin na podstawie wartości z instrukcji oraz porównania wzrokowego: szczelina 3 – \SI{0.2}{\milli\meter}, 2 – \SI{0.5}{\milli\meter}, 1 – \SI{1}{\milli\meter}, 4 – \SI{1.5}{\milli\meter}. Szerokość przesłony skanera PASCO OS-8441 ustawiano zgodnie z instrukcją, tzn. równą szerokości szczeliny wejściowej. Dla szczelin 3, 2 i 1 wynosiła ona odpowiednio \SI{0.2}{\milli\meter}, \SI{0.5}{\milli\meter} i \SI{1}{\milli\meter}. Wyjątkiem była szczelina 4 (\SI{1.5}{\milli\meter}): zamiast zmieniać czułość czujnika światła w skanerze, ustawiono dla niej przesłonę \SI{1}{\milli\meter}, aby uniknąć nasycenia detektora.
+Numeracja szczelin wejściowych przy stanowisku była niezgodna z instrukcją, dlatego szerokości przypisano na podstawie wartości z instrukcji i porównania wzrokowego: szczelina 3~--~\SI{0.2}{\milli\meter}, 2 -- \SI{0.5}{\milli\meter}, 1 -- \SI{1}{\milli\meter}, 4 -- \SI{1.5}{\milli\meter}. Przesłonę skanera ustawiano na szerokość równą szerokości szczeliny wejściowej. Wyjątkiem była szczelina \SI{1.5}{\milli\meter}, dla której zamiast zmieniać czułość czujnika ustawiono przesłonę \SI{1}{\milli\meter}, aby uniknąć nasycenia detektora.
 
 \section{Kalibracja spektrometru}
-Przy stanowisku nie było diody RGB, więc do kalibracji użyto linii lampy spektralnej. Długości fal $\lambda$ odczytano jako maksima w widmie spektrometru Flame-T (Rysunek~\ref{fig:plots_oceaninsight}). Położenie $y$ każdego piku wyznaczono, dopasowując profil Gaussa do punktów powyżej połowy jego wysokości (dla piku \SI{435.88}{\nano\meter} przy siatce \SI{500}{rys\per\milli\meter}, zlanego z sąsiednim sygnałem, powyżej 75\% wysokości). Kalibrację wykonano dla szczeliny \SI{0.5}{\milli\meter} (Tabela~\ref{tab:linie}).
+Przy stanowisku nie było diody RGB, dlatego do kalibracji użyto linii lampy spektralnej. Surowe widma ze skanera zamieszczono w Suplemencie (Rysunki~\ref{fig:plots3-6} i~\ref{fig:plots7-10}). Długości fal $\lambda$ odczytano jako maksima w widmie spektrometru Flame-T (Rysunek~\ref{fig:plots_oceaninsight}). Położenie $y$ każdego piku wyznaczono, dopasowując profil Gaussa do punktów powyżej połowy jego wysokości (dla piku \SI{435.88}{\nano\meter} przy siatce \SI{500}{rys\per\milli\meter}, zlanego z sąsiednim sygnałem, powyżej 75\% wysokości). Do kalibracji wybrano pomiary ze szczeliną \SI{0.5}{\milli\meter}, a otrzymane wartości zebrano w Tabeli~\ref{tab:linie}.
 
 \begin{figure}[ht]
 \centering
@@ -302,7 +301,7 @@ Przy stanowisku nie było diody RGB, więc do kalibracji użyto linii lampy spek
 
 \begin{table}[ht]
 \centering
-\caption{Dane do kalibracji spektrometru: długości fal $\lambda$ maksimów odczytanych z widma Flame-T oraz położenia $y$ środków odpowiadających im pików zmierzonych skanerem dla siatek 1000 i \SI{500}{rys\per\milli\meter} przy szczelinie wejściowej i przesłonie detektora o szerokości \SI{0.5}{\milli\meter}. Położenia wyznaczono z dopasowania Gaussa, a ich niepewność przyjęto jako $u_y = \SI{0.1}{\milli\meter}$.}
+\caption{Dane do kalibracji spektrometru: długości fal $\lambda$ maksimów odczytanych z widma Flame-T oraz położenia $y$ środków odpowiadających im pików zmierzonych skanerem dla siatek 1000 i \SI{500}{rys\per\milli\meter} przy szczelinie wejściowej i przesłonie detektora o szerokości \SI{0.5}{\milli\meter}. Położenia wyznaczono z dopasowania Gaussa, a~ich niepewność przyjęto jako $u_y = \SI{0.1}{\milli\meter}$.}
 \label{tab:linie}
 \begin{tabular}{|c||c|c|}
 \hline
@@ -324,28 +323,27 @@ y(\lambda) = a_0 + a_1(\lambda - \lambda_0), \qquad \lambda_0 = \SI{500}{\nano\m
 \end{equation}
 Za zmienną niezależną przyjęto $\lambda$, ponieważ jej niepewność uznano za zaniedbywalną w porównaniu z niepewnością położenia $u_y = \SI{0.1}{\milli\meter}$. Taką wartość $u_y$ uzasadnia porównanie serii dla różnych szczelin, w których położenia tych samych pików różnią się zwykle o około \SI{0.1}{\milli\meter}. Przesunięcie o $\lambda_0$ zmniejsza korelacje parametrów.
 
-Dla siatki \SI{500}{rys\per\milli\meter} model dobrze opisuje dane ($\chi^2 = \num{1.9}$ przy 2 stopniach swobody, $p \approx \num{0.38}$). Dla siatki \SI{1000}{rys\per\milli\meter} otrzymano $\chi^2 = \num{38.9}$ przy 3 stopniach swobody ($p \approx \num{2e-8}$), a reszty układają się w łuk, co świadczy o nieliniowości zależności $y(\lambda)$. Model liniowy jest więc dla tej siatki jedynie przybliżeniem. Aby uwzględnić rozbieżność, niepewności parametrów i położeń pomnożono przez $\sqrt{\chi^2/\nu} \approx \num{3.6}$, gdzie $\nu$ jest liczbą stopni swobody. Wyniki zebrano w Tabeli~\ref{tab:fit}, a dopasowania i reszty pokazano na Rysunku~\ref{fig:calibration}.
+Dla siatki \SI{500}{rys\per\milli\meter} model dobrze opisuje dane ($\chi^2 = \num{1.9}$ przy 2 stopniach swobody, $p \approx \num{0.38}$). Dla siatki \SI{1000}{rys\per\milli\meter} otrzymano $\chi^2 = \num{38.9}$ przy 3 stopniach swobody ($p \approx \num{2e-8}$), a reszty układają się w~łuk, co świadczy o nieliniowości zależności $y(\lambda)$. Model liniowy jest więc dla tej siatki jedynie przybliżeniem. Aby uwzględnić rozbieżność, niepewności parametrów i położenia (przy wyznaczaniu $u_\lambda$) pomnożono przez $\sqrt{\chi^2/\nu} \approx \num{3.6}$, gdzie $\nu$ jest liczbą stopni swobody. Zabieg ten nie usuwa systematycznego odchylenia od prostej. Wyniki zebrano w Tabeli~\ref{tab:fit}, a dopasowania i reszty pokazano na Rysunku~\ref{fig:calibration}.
 
 \begin{table}[ht]
 \centering
 \caption{Parametry modelu~\eqref{eq:model} wraz z niepewnościami, kowariancjami $c_{kl}$ i współczynnikami korelacji $\rho_{kl}$.}
 \label{tab:fit}
-\begin{tabular}{lcc}
-\toprule
- & \SI{1000}{rys\per\milli\meter} & \SI{500}{rys\per\milli\meter} \\
-\midrule
-$a_0$ [mm] & \num{11.57 \pm 0.16} & \num{20.520 \pm 0.052} \\
-$a_1$ [mm/nm] & \num{0.1067 \pm 0.0022} & \num{0.04485 \pm 0.00076} \\
-$c_{01}$ [mm$^2$/nm] & \num{1.4e-5} & \num{-1.17e-5} \\
-$\rho_{01}$ & \num{0.04} & \num{-0.29} \\
-\bottomrule
+\begin{tabular}{|l||c|c|}
+\hline
+ & \SI{1000}{rys\per\milli\meter} & \SI{500}{rys\per\milli\meter} \\ \hline
+\hline
+$a_0$ [mm] & \num{11.57 \pm 0.16} & \num{20.520 \pm 0.052} \\ \hline
+$a_1$ [mm/nm] & \num{0.1067 \pm 0.0022} & \num{0.04485 \pm 0.00076} \\ \hline
+$c_{01}$ [mm$^2$/nm] & \num{1.4e-5} & \num{-1.17e-5} \\ \hline
+$\rho_{01}$ & \num{0.04} & \num{-0.29} \\ \hline
 \end{tabular}
 \end{table}
 
 \begin{figure}[ht]
 \centering
 \includegraphics[width=0.9\textwidth]{fig_calibration.pdf}
-\caption{Kalibracja spektrometru: położenie piku $y$ w funkcji długości fali $\lambda$ (u góry) i reszty dopasowania (u dołu). Dla siatki 1000 rys/mm słupki błędów uwzględniają powiększenie niepewności.}
+\caption{Kalibracja spektrometru: położenie piku $y$ w funkcji długości fali $\lambda$ (u góry) i reszty dopasowania (u dołu). Słupki błędów odpowiadają $u_y = \SI{0.1}{\milli\meter}$.}
 \label{fig:calibration}
 \end{figure}
 
@@ -361,9 +359,12 @@ u_\lambda^2(y) = \frac{1}{[y'(\lambda)]^2}\left[ \sum_{k,l} (\lambda-\lambda_0)^
 \end{equation}
 gdzie $c_{kk} = u^2(a_k)$, a $y'(\lambda)$ jest pochodną modelu. W zakresie kalibracji $u_\lambda$ wynosi od \num{3.7} do \SI{4.4}{\nano\meter} dla siatki \SI{1000}{rys\per\milli\meter} i od \num{2.5} do \SI{2.9}{\nano\meter} dla siatki \SI{500}{rys\per\milli\meter}.
 
-
-
 \section{Podsumowanie}
+Zbudowany spektrometr pozwolił zarejestrować widma lampy spektralnej dla obu siatek dyfrakcyjnych. Kalibrację przeprowadzono dla szczeliny \SI{0.5}{\milli\meter}, wykorzystując pięć linii dla siatki \SI{1000}{rys\per\milli\meter} i cztery dla siatki \SI{500}{rys\per\milli\meter}.
+
+Dla siatki \SI{500}{rys\per\milli\meter} liniowa zależność $y(\lambda)$ dobrze opisuje dane, a niepewność długości fali wynosi \numrange{2.5}{2.9}~nm. Gęstsza siatka daje około 2,4 razy większą dyspersję (\SI{0.107}{\milli\meter\per\nano\meter} wobec \SI{0.045}{\milli\meter\per\nano\meter}), jednak dla niej reszty układają się w łuk. Wynika to z równania siatki, według którego proporcjonalny do $\lambda$ jest sinus kąta ugięcia, a nie sam kąt, co przy większych kątach staje się wyraźniejsze. Otrzymane dla siatki \SI{1000}{rys\per\milli\meter} niepewności \numrange{3.7}{4.4}~nm należy więc traktować jako orientacyjne.
+
+Zależność tę lepiej powinien opisywać model uwzględniający równanie siatki i geometrię układu, który dla pierwszego rzędu ma postać $y(\lambda) = y_0 + f\tan\left(\arcsin\left(\lambda/D\right) - \theta_0\right)$, gdzie $\theta_0$ jest kątem między osią soczewki~$S_3$ a wiązką padającą na siatkę, $y_0$ -- położeniem detektora na tej osi, a $f$ -- efektywną ogniskową $S_3$. Wiarygodne wyznaczenie tych trzech parametrów wymagałoby większej liczby linii o znanych długościach fali oraz uwzględnienia niepewności tych długości.
 
 \FloatBarrier
 \begin{thebibliography}{9}
